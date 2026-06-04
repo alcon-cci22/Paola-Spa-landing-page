@@ -1,0 +1,417 @@
+
+
+
+
+/* ANIMACIONES */
+.reveal{
+    opacity:0;
+    transform:translateY(50px);transition:1s cubic-bezier(.22,1,.36,1);
+    will-change:transform;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0)}
+
+/* FLOAT */
+.float{
+    animation:float 6s ease-in-out infinite
+}
+@keyframes
+ float{0%,100%{transform:translateY(0)}
+ 50%{transform:translateY(-15px)}}
+
+/* BOTONES */
+.btn{
+    transition:.4s;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+.btn:hover{
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 20px 40px rgba(236,72,153,.4);
+}
+/* NAV */
+ nav ul li{
+    position:relative;
+    cursor:pointer;
+}
+nav ul li::after{
+content:"";
+position:absolute;
+left:0;bottom:-5px;width:0;
+height:2px;
+background:#ec4899;
+transition:.3s;
+}
+nav ul li:hover::after{
+    width:100%;
+}
+
+/* MOBILE MENU */
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+.mobile-menu{
+display:none;
+flex-direction:column;
+gap:15px;
+position:absolute;
+top:70px;left:0;width:100%;
+background:white;padding:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+.mobile-menu a{
+padding:12px;
+border-radius:10px;
+transition:.4s;
+}
+.mobile-menu a:hover{
+background:#ec4899;
+color:white;
+transform:scale(1.05);
+}
+.mobile-menu.active{
+    display:flex;
+}
+/* SOCIAL */
+
+.social-wrap{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    z-index:999;}
+.main-btn{
+    width:60px;
+    height:60px;
+    background:#ec4899;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.socials{
+    display:none;
+    flex-direction:column;
+    gap:10px;
+    margin-bottom:10px;
+}
+.social{
+width:45px;
+height:45px;
+background:#fff;
+color:#ec4899;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+transition:.4s;
+}
+
+.social:hover{transform:scale(1.3) rotate(30deg);}
+.social:nth-child(1):hover{background:#000000;color:#fff;}
+.social:nth-child(2):hover{background:#25D366;color:#fff;}
+.social:nth-child(3):hover{background:#1877F2;color:#fff;}
+.social:nth-child(4):hover{background:#ec4899;color:#fff;}
+.social-wrap.active .socials{display:flex}
+
+/* SERVICIOS */
+.service-card{
+    perspective:1000px;
+}
+.service-inner{
+    position:relative;
+    height:150px;
+    transform-style:preserve-3d;
+    transition:.8s;
+}
+.service-card:hover .service-inner{
+    transform:rotateY(180deg);
+}
+.service-front,.service-back{
+position:absolute;
+width:100%;
+height:100%;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+border-radius:12px;
+backface-visibility:hidden;
+}
+.service-back{
+    background:#ec4899;
+    color:white;
+    transform:rotateY(180deg);
+    padding:10px;
+}
+
+/* BENEFICIOS */
+.benefit i{
+    transition:.4s;
+}
+.benefit:hover i{
+    opacity:0;
+    transform:scale(0);
+}
+
+  /* ------------------  GALERIA  -------------------------- */
+.gallery-wrapper {
+  display:flex;
+  justify-content:center;
+  align-items:stretch;
+  gap:30px;
+  max-width:1400px;
+  margin:auto;
+}
+
+/* COLUMNAS */
+.gallery-side {
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:25px;
+  width:320px;
+}
+
+/* IMAGEN CENTRAL */
+ .gallery-center {
+   width:500px;
+  height:820px;
+  overflow:hidden;
+  border-radius:24px;
+  position:relative;
+  box-shadow:0 20px 50px rgba(0,0,0,.15);
+  z-index:10;
+  display:block;
+flex-shrink:0;
+}
+ .gallery-center img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:1s;
+  filter:brightness(.92);
+  display:block;
+ }
+/* IMAGENES LATERALES */
+.gallery-item.small {
+  height:395px;
+  overflow:hidden;
+  border-radius:22px;
+  position:relative;
+  box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+.gallery-item.small img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:1s;
+  filter:brightness(.92);
+}
+
+/* HOVER */
+.gallery-item img:hover,
+.gallery-center img:hover{
+  transform:scale(1.08);
+  filter:brightness(1);
+}
+/* EFECTO PREMIUM */
+.gallery-item,
+.gallery-center{
+  transition:.5s;
+}
+
+.gallery-item:hover,
+.gallery-center:hover{
+  transform:translateY(-15px);
+}
+
+
+
+/* TESTIMONIOS */
+
+.swiper-slide{transition:.4s;}
+.swiper-slide:hover{transform:translateY(-10px) scale(1.03);}
+
+/* SWIPER ANIMACION ENTRADA */
+.reveal-swiper{
+opacity:0;
+transform:translateY(100px) scale(.9);
+transition:1s ease;
+}
+
+.reveal-swiper.active{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+/* ANIMACION DE CADA CARD */
+.swiper-slide{
+opacity:0;
+transform:translateY(40px);
+transition:.6s;
+}
+
+/* cuando se activa */
+.reveal-swiper.active .swiper-slide{
+opacity:1;
+transform:translateY(0);
+}
+
+/* delay tipo escalonado */
+.reveal-swiper.active .swiper-slide:nth-child(1){transition-delay:.2s;}
+.reveal-swiper.active .swiper-slide:nth-child(2){transition-delay:.4s;}
+.reveal-swiper.active .swiper-slide:nth-child(3){transition-delay:.6s;}
+.reveal-swiper.active .swiper-slide:nth-child(4){transition-delay:.8s;}
+
+/* HOVER PREMIUM */
+.swiper-slide:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(236,72, 153,.3);
+}
+
+/* GLOW EN ESTRELLAS */
+
+.ri-star-fill{
+filter:drop-shadow(0 0 4px gold);
+}
+/* EFECTO SUAVE EN IMAGEN */
+.swiper-slide img{
+transition:.4s;
+}
+.swiper-slide:hover img{
+transform:scale(1.1);
+}
+
+.swiper{
+padding:30px 0;
+}
+
+.swiper-slide{
+transition:.4s;
+}
+
+.swiper-slide-active{
+opacity:1;
+}
+
+/* DARK MODE */
+.dark{
+  background:#111;
+  color:white;
+}
+
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4,
+.dark p,
+.dark li,
+.dark a{
+  color:white !important;
+}
+
+.dark nav,.dark section,.dark .bg-white,.dark .bg-gray-50,
+.dark .bg-pink-50,.dark .mobile-menu{
+background:#1a1a1a !important;
+}
+
+.dark footer{background:#000}
+
+/* FIX SOLO SOCIAL EN DARK */
+.dark .social i{
+color:#000 !important;
+}
+
+.dark .social{
+background:#fff !important;
+}
+
+ 
+/* ICONO DARK MODE */
+.dark  #darkIcon {
+  color:white !important;
+}
+
+/* MENU HAMBURGUESA DARK */
+.dark .menu-btn i{
+  color:white !important;
+}
+
+
+
+
+
+ /* responsive  */
+@media(max-width:768px){
+.menu-btn{display:block;}
+nav ul{display:none;}
+}
+
+@media(max-width:640px){
+
+  .gallery-side{
+    flex-direction:column;
+  }
+
+  .gallery-item.small{
+    width:100%;
+    height:240px;
+  }
+
+  .gallery-center{
+    /* height:420px; */
+    height:320px;
+  }
+
+}
+
+@media(max-width:900px){
+
+  .gallery-wrapper{
+    flex-direction:column;
+    align-items:center;
+     overflow:hidden;
+  }
+
+  .gallery-side{
+    width:100%;
+    flex-direction:row;
+  }
+
+  .gallery-center{
+    width:100%;
+    max-width:600px;
+    height:600px;
+  }
+
+  .gallery-item.small{
+    width:50%;
+    height:260px;
+  }
+
+}
+
+@media(max-width:1100px){
+
+  .gallery-wrapper{
+    gap:15px;
+  }
+
+  .gallery-side{
+    width:250px;
+  }
+
+  .gallery-center{
+    width:380px;
+    height:700px;
+  }
+
+  .gallery-item.small{
+    height:335px;
+  }
+
+}

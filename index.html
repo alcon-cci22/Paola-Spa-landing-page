@@ -1,0 +1,280 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paola Spa Pro</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+ <link rel="stylesheet" href="estilos.css">  
+
+</head>
+
+<body class="bg-white text-gray-800">
+
+<!-- NAV -->
+  <nav class="flex justify-between items-center px-10 py-5 
+   shadow sticky top-0 bg-white z-50 relative">
+<h1 class="text-pink-500 font-bold text-xl">Paola Spa</h1>
+
+<div class="flex items-center gap-4">
+<ul class="hidden md:flex gap-6">
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#nosotros">Nosotros</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#galeria">Galería</a></li>
+<li><a href="#testimonios">Testimonios</a></li>
+</ul>
+
+<i class="ri-moon-line text-xl cursor-pointer" onclick="toggleDark()" 
+      id="darkIcon"></i>
+
+<div class="menu-btn" onclick="toggleMenu()">
+<i class="ri-menu-line"></i>
+</div>
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Galería</a>
+<a href="#testimonios">Testimonios</a>
+</div>
+</nav>
+
+<!-- Inicio -->
+<section class="grid md:grid-cols-2 px-10 py-20 items-center bg-pink-50"id="inicio">
+<div class="space-y-6">
+<h2 class="text-5xl font-bold reveal">Relájate, renueva tu energía y luce increíble</h2>
+<p class="text-gray-500 reveal">Tratamientos profesionales para tu bienestar 
+          físico y mental</p>
+<button class="bg-pink-500 text-white px-6 py-3 rounded-full reveal btn">Reservar</button>
+</div>
+<img src="1.jpg" class="rounded-2xl float reveal"  loading="lazy">
+</section>
+
+<!-- NOSOTROS -->
+<section class="grid md:grid-cols-2 items-center gap-10 px-10 py-24"id="nosotros">
+<div class="reveal">
+<h3 class="text-3xl font-bold mb-4">Sobre Nosotros</h3>
+<p class="text-gray-600">En Paola Spa combinamos tecnología avanzada con tratamientos 
+    naturales para brindarte una experiencia única.</p>
+</div>
+<img src="2.jpg" class="rounded-2xl shadow-xl h-72 w-full object-cover reveal"
+            loading="lazy">
+</section>
+
+<!-- SERVICIOS -->
+ <section class="py-20 px-10 text-center" id="servicios">
+<h3 class="text-3xl font-bold mb-10 reveal">Servicios</h3>
+<div class="grid md:grid-cols-4 gap-6">
+
+<div class="service-card reveal">
+<div class="service-inner shadow rounded-xl">
+<div class="service-front"><i class="ri-heart-pulse-line text-3xl text-pink-500"></i><p>Facial</p></div>
+<div class="service-back">Limpieza profunda mejora piel y brillo natural</div>
+</div></div>
+
+<div class="service-card reveal">
+<div class="service-inner shadow rounded-xl">
+<div class="service-front"><i class="ri-hand-heart-line text-3xl text-pink-500"></i><p>Masaje</p></div>
+<div class="service-back">Relaja músculos reduce estrés mejora circulación</div>
+</div></div>
+
+<div class="service-card reveal">
+<div class="service-inner shadow rounded-xl">
+<div class="service-front"><i class="ri-body-scan-line text-3xl text-pink-500"></i><p>Corporal</p></div>
+<div class="service-back">Moldea cuerpo elimina toxinas mejora firmeza</div>
+</div></div>
+
+<div class="service-card reveal">
+<div class="service-inner shadow rounded-xl">
+<div class="service-front"><i class="ri-emotion-happy-line text-3xl text-pink-500"></i><p>Relax</p></div>
+<div class="service-back">Desconecta mente renueva energía equilibrio total</div>
+</div></div>
+
+</div>
+</section>
+
+
+<!-- BENEFICIOS -->
+
+<section class="py-24 px-10 bg-pink-50 text-center">
+<h3 class="text-4xl font-bold mb-16 reveal">¿Por qué elegirnos?</h3>
+<div class="grid md:grid-cols-4 gap-8">
+<div class="benefit reveal"><i class="ri-home-line text-4xl text-pink-500"></i>
+<p>Relajación total</p></div>
+<div class="benefit reveal"><i class="ri-medal-line text-4xl text-pink-500"></i><p>Profesionales</p></div>
+<div class="benefit reveal"><i class="ri-flask-line text-4xl text-pink-500"></i><p>Tecnología</p></div>
+<div class="benefit reveal"><i class="ri-heart-line text-4xl text-pink-500"></i>
+<p>Resultados reales</p></div>
+</div>
+</section>
+
+<!-- GALERIA -->
+
+<section class="py-20 px-6 md:px-10 overflow-hidden" id="galeria">
+  <h3 class="text-4xl text-center mb-14 font-bold reveal">
+    Galería
+  </h3>
+
+  <div class="gallery-wrapper">
+
+    <!-- LEFT -->
+    <div class="gallery-side left-side">
+
+      <div class="gallery-item small reveal">
+        <img 
+          src="3.jpg"
+          alt="" loading="lazy">
+      </div>
+
+      <div class="gallery-item small reveal">
+        <img 
+          src="2.jpg"
+          alt="" loading="lazy">
+      </div>
+
+    </div>
+
+    <!-- CENTER -->
+    <div class="gallery-center ">
+      <img 
+        src="5.jpg"
+        alt="" loading="lazy" >
+    </div>
+
+    <!-- RIGHT -->
+    <div class="gallery-side right-side">
+
+      <div class="gallery-item small reveal">
+        <img 
+          src="6.jpg"
+          alt="" loading="lazy">
+      </div>
+
+      <div class="gallery-item small reveal">
+        <img 
+          src="1.jpg"
+          alt="" loading="lazy">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- PROMO -->
+
+<section class="py-20 px-10 text-center bg-pink-500 text-white">
+<h3 class="text-4xl font-bold mb-6 reveal">Promoción especial</h3>
+<p class="mb-6 reveal">20% de descuento en tu primera sesión</p>
+ <button class="bg-pink-500 text-white px-6 py-3 rounded-full border-2
+  border-white reveal btn"> Reservar ahora </button>
+</section>
+ 
+<!-- TESTIMONIOS -->
+
+   <section class="py-24 px-10 bg-gray-50" id="testimonios" >
+  <h3 class="text-4xl text-center mb-16 font-bold reveal">Testimonios</h3>
+
+  <div class="swiper reveal-swiper">
+    <div class="swiper-wrapper">
+
+      <!-- 1 -->
+      <div class="swiper-slide p-8 bg-white/80 backdrop-blur-lg rounded-2xl
+       shadow-lg text-center border border-pink-100">
+        <img src="8.jpg" 
+        class="w-20 h-20 mx-auto rounded-full mb-4 border-4 border-pink-200" loading="lazy">
+
+        <div class="flex justify-center gap-1 text-yellow-400 mb-2">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+        </div>
+
+        <p class="text-gray-600">Excelente servicio ✨</p>
+      </div>
+
+      <!-- 2 -->
+      <div class="swiper-slide p-8 bg-white/80 backdrop-blur-lg rounded-2xl
+       shadow-lg text-center border border-pink-100">
+        <img src="9.jpg"
+        class="w-20 h-20 mx-auto rounded-full mb-4 border-4 border-pink-200"
+         loading="lazy">
+
+        <div class="flex justify-center gap-1 text-yellow-400 mb-2">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+        </div>
+
+        <p class="text-gray-600">Muy recomendado 💆‍♀️</p>
+      </div>
+
+      <!-- 3 -->
+      <div class="swiper-slide p-8 bg-white/80 backdrop-blur-lg rounded-2xl shadow-lg 
+      text-center border border-pink-100">
+        <img src="10.jpg"
+        class="w-20 h-20 mx-auto rounded-full mb-4 border-4 border-pink-200" loading="lazy">
+
+        <div class="flex justify-center gap-1 text-yellow-400 mb-2">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+        </div>
+
+        <p class="text-gray-600">Experiencia increíble 😍</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+
+<div class="social-wrap" id="social">
+<div class="socials">
+<div class="social"><i class="ri-twitter-x-line"></i></div>
+<div class="social"><i class="ri-whatsapp-line"></i></div>
+<div class="social"><i class="ri-facebook-fill"></i></div>
+<div class="social"><i class="ri-instagram-line"></i></div>
+</div>
+<div class="main-btn" onclick="toggleSocial()"><i class="ri-add-line"></i></div>
+</div>
+
+<!-- FOOTER -->
+
+<footer class="bg-gray-900 text-white text-center py-6">
+ © 2026 Paola Spa
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+   <script src="script.js"></script>  
+</body>
+</html>
+
+
+
+
+
+
+
